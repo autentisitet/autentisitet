@@ -62,7 +62,7 @@ GitHub Actions、仓库卫生、项目布局、前后端质量、PowerShell 和 
 
 | 流程 | 项目 | 覆盖内容 |
 | --- | --- | --- |
-| 报告交付 | [latex-report-delivery](https://github.com/autentisitet/latex-report-delivery) | MiKTeX / TeX Live + Podman CI → 可复现的 XeLaTeX PDF 交付 |
+| 报告交付 | [latex-report-delivery](https://github.com/autentisitet/latex-report-delivery) | MiKTeX / TeX Live + Podman CI → 可复现的 XeLaTeX PDF 交付 + 报告写作 skills |
 | 知识同步 | [notion-github-sync](https://github.com/autentisitet/notion-github-sync) | Notion 页面树 → 增量导出到私有 GitHub Markdown 仓库 |
 | 文献研究 | [paper-rader](https://github.com/autentisitet/paper-rader) | 学术检索 → 本地 SQLite 文库 → Obsidian / Zotero |
 

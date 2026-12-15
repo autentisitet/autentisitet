@@ -67,7 +67,7 @@ Smaller tools that keep my local setup, writing, and research workflow reproduci
 
 | Flow | Project | What it covers |
 | --- | --- | --- |
-| Reports | [latex-report-delivery](https://github.com/autentisitet/latex-report-delivery) | MiKTeX / TeX Live + Podman CI → reproducible XeLaTeX PDF delivery |
+| Reports | [latex-report-delivery](https://github.com/autentisitet/latex-report-delivery) | MiKTeX / TeX Live + Podman CI → reproducible XeLaTeX PDF delivery + report-writing skills |
 | Knowledge | [notion-github-sync](https://github.com/autentisitet/notion-github-sync) | Notion page tree → incremental Markdown export in a private repo |
 | Research | [paper-rader](https://github.com/autentisitet/paper-rader) | Academic search → local SQLite library → Obsidian / Zotero |
 

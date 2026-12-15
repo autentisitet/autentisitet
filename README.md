@@ -61,6 +61,19 @@ discovery and activation evaluations.
 
 ---
 
+## Environment & workflow
+
+Smaller tools that keep my local setup, writing, and research workflow reproducible:
+
+| Flow | Project | What it covers |
+| --- | --- | --- |
+| Reports | [latex-report-delivery](https://github.com/autentisitet/latex-report-delivery) | MiKTeX / TeX Live + Podman CI → reproducible XeLaTeX PDF delivery |
+| Knowledge | [notion-github-sync](https://github.com/autentisitet/notion-github-sync) | Notion page tree → incremental Markdown export in a private repo |
+| Research | [paper-rader](https://github.com/autentisitet/paper-rader) | Academic search → local SQLite library → Obsidian / Zotero |
+| Boot diagnostics | [ventoy-linux-boot-configs](https://github.com/autentisitet/ventoy-linux-boot-configs) | Ventoy GRUB2 profiles for VMD / NVIDIA / ASPM / IOMMU live-boot issues |
+
+---
+
 ## Tech I use most
 
 Python · PyTorch · OpenCV · FastAPI · SQLite · Nginx · Docker/Podman · Makefile · GitHub Actions · Codex · Bash

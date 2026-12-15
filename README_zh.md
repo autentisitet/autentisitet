@@ -56,6 +56,19 @@ GitHub Actions、仓库卫生、项目布局、前后端质量、PowerShell 和 
 
 ---
 
+## 环境与工作流
+
+这些较小的工具让本机配置、写作和资料管理流程保持可复现：
+
+| 流程 | 项目 | 覆盖内容 |
+| --- | --- | --- |
+| 报告交付 | [latex-report-delivery](https://github.com/autentisitet/latex-report-delivery) | MiKTeX / TeX Live + Podman CI → 可复现的 XeLaTeX PDF 交付 |
+| 知识同步 | [notion-github-sync](https://github.com/autentisitet/notion-github-sync) | Notion 页面树 → 增量导出到私有 GitHub Markdown 仓库 |
+| 文献研究 | [paper-rader](https://github.com/autentisitet/paper-rader) | 学术检索 → 本地 SQLite 文库 → Obsidian / Zotero |
+| 启动排障 | [ventoy-linux-boot-configs](https://github.com/autentisitet/ventoy-linux-boot-configs) | Ventoy GRUB2 配置，处理 VMD / NVIDIA / ASPM / IOMMU 导致的 Linux Live 启动问题 |
+
+---
+
 ## 常用技术
 
 Python · PyTorch · OpenCV · FastAPI · SQLite · Nginx · Docker/Podman · Makefile · GitHub Actions · Codex · Bash

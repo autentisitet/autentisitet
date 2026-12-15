@@ -29,9 +29,9 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%23c084fc&color_dots=%23ebedf0,%23c4def5,%2388bce8,%234c96d2,%231f6fae
-            dist/github-contribution-grid-snake-dark.svg?color_snake=%23c084fc&color_dots=%23161b22,%230e345a,%23175c91,%232987c1,%2358b4ec
-            dist/github-contribution-grid-snake-mobile-dark.svg?color_snake=%23c084fc&color_dots=%23161b22,%230e345a,%23175c91,%232987c1,%2358b4ec
+            dist/github-contribution-grid-snake.svg?color_snake=%237c3aed&color_dots=%23f3ecdf,%23ffefb3,%23ffd166,%23ff9f1c,%23d97706
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23c084fc&color_dots=%231c1712,%234d3510,%238a5a0f,%23d18a13,%23ffd166
+            dist/github-contribution-grid-snake-mobile-dark.svg?color_snake=%23c084fc&color_dots=%231c1712,%234d3510,%238a5a0f,%23d18a13,%23ffd166
 
       - name: Add bounded tail growth
         run: python3 scripts/snake_growth.py dist/*.svg

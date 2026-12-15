@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Add two bounded, temporary tail segments to pinned Platane/snk SVG output."""
+"""Add bounded, temporary tail segments to pinned Platane/snk SVG output."""
 import argparse
 import copy
 import re
@@ -8,6 +8,10 @@ from pathlib import Path
 
 SVG = 'http://www.w3.org/2000/svg'
 MAX_SVG_BYTES = 2_000_000
+EXTRA_SEGMENTS = 3
+HOLD_MS = 1800
+FADE_END_MS = 2400
+MIN_PULSE_GAP_MS = 2400
 ET.register_namespace('', SVG)
 
 
@@ -39,17 +43,18 @@ def add_growth(text: str) -> str:
         r'@keyframes c\w+\{([\d.]+)%\{fill:', css
     ))
     # Avoid a permanently long tail on dense graphs: one pulse at most every 2.4s.
+    tail_span = delay * (EXTRA_SEGMENTS - 1)
     pulses = []
     for time in eaten:
-        if time > delay * 5 and time + 1800 < milliseconds:
-            if not pulses or time - pulses[-1] >= 2400:
+        if time > delay * 5 and time + FADE_END_MS + tail_span < milliseconds:
+            if not pulses or time - pulses[-1] >= MIN_PULSE_GAP_MS:
                 pulses.append(time)
     group = ET.Element(f'{{{SVG}}}g', {'id': 'snake-growth'})
-    for index in (1, 2):
+    for index in range(1, EXTRA_SEGMENTS + 1):
         frames = ['0%,100%{opacity:0}']
         for time in pulses:
             start = time + (index - 1) * delay
-            for offset, opacity in ((0, 0), (100, 1), (900, 1), (1300, 0)):
+            for offset, opacity in ((0, 0), (100, 1), (HOLD_MS, 1), (FADE_END_MS, 0)):
                 frames.append(f'{(start + offset) / milliseconds * 100:.5f}%{{opacity:{opacity}}}')
         name = f'snake-growth-{index}'
         css += f'@keyframes {name}' + '{' + ''.join(frames) + '}'

@@ -16,10 +16,14 @@ class GrowthTests(unittest.TestCase):
         root = ET.fromstring(add_growth(FIXTURE))
         self.assertEqual(len(root.findall(f'{{{SVG}}}rect')), 4)
         group = root.find(f"{{{SVG}}}g[@id='snake-growth']")
-        self.assertEqual(len(group.findall(f'.//{{{SVG}}}rect')), 2)
+        self.assertEqual(len(group.findall(f'.//{{{SVG}}}rect')), 3)
         css = root.find(f'{{{SVG}}}style').text
         self.assertIn('0%,100%{opacity:0}', css)
-        self.assertIn('animation-delay:200ms', ET.tostring(group, encoding='unicode'))
+        group_xml = ET.tostring(group, encoding='unicode')
+        self.assertIn('animation-delay:200ms', group_xml)
+        self.assertIn('animation-delay:300ms', group_xml)
+        self.assertEqual(css.count('0%,100%{opacity:0}'), 3)
+        self.assertIn('44.00000%{opacity:0}', css)
         self.assertEqual(css.count('20.00000%{opacity:0}'), 1)
 
     def test_idempotent(self):

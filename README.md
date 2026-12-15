@@ -83,25 +83,25 @@ Smaller tools that keep my local setup, writing, and research workflow reproduci
 ## Tech I use most
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-2f5d7c?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PyTorch-7a4b3f?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/FastAPI-2e6b63?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/MySQL-365a73?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-3d527a?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-7a4f3b?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
-  <img src="https://img.shields.io/badge/React-3d6f82?style=flat-square&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/Vue.js-3f725c?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/TypeScript-36557a?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-7a6e35?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-7a4a3b?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-3c6080?style=flat-square&logo=css&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Docker-355d80?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Podman-5a4a70?style=flat-square&logo=podman&logoColor=white" alt="Podman" />
-  <img src="https://img.shields.io/badge/Nginx-356b4d?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-3d587a?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Makefile-54496b?style=flat-square&logo=gnumake&logoColor=white" alt="Makefile" />
-  <img src="https://img.shields.io/badge/Bash-426b47?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/Codex-4a466b?style=flat-square&logo=openai&logoColor=white" alt="Codex" />
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-2f5d7c?style=flat-square&logo=python&logoColor=white" alt="Python" /></a>
+  <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-7a4b3f?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" /></a>
+  <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-2e6b63?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /></a>
+  <a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-365a73?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /></a>
+  <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-3d527a?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /></a>
+  <a href="https://www.sqlalchemy.org/"><img src="https://img.shields.io/badge/SQLAlchemy-7a4f3b?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" /></a>
+  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-3d6f82?style=flat-square&logo=react&logoColor=white" alt="React" /></a>
+  <a href="https://vuejs.org/"><img src="https://img.shields.io/badge/Vue.js-3f725c?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js" /></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-36557a?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-7a6e35?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-7a4a3b?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-3c6080?style=flat-square&logo=css&logoColor=white" alt="CSS3" /></a>
+  <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-355d80?style=flat-square&logo=docker&logoColor=white" alt="Docker" /></a>
+  <a href="https://podman.io/"><img src="https://img.shields.io/badge/Podman-5a4a70?style=flat-square&logo=podman&logoColor=white" alt="Podman" /></a>
+  <a href="https://nginx.org/"><img src="https://img.shields.io/badge/Nginx-356b4d?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" /></a>
+  <a href="https://docs.github.com/en/actions"><img src="https://img.shields.io/badge/GitHub%20Actions-3d587a?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" /></a>
+  <a href="https://www.gnu.org/software/make/"><img src="https://img.shields.io/badge/Makefile-54496b?style=flat-square&logo=gnumake&logoColor=white" alt="Makefile" /></a>
+  <a href="https://www.gnu.org/software/bash/"><img src="https://img.shields.io/badge/Bash-426b47?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" /></a>
+  <a href="https://openai.com/codex/"><img src="https://img.shields.io/badge/Codex-4a466b?style=flat-square&logo=openai&logoColor=white" alt="Codex" /></a>
 </p>
 
 ---
